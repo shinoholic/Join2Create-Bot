@@ -1,6 +1,6 @@
 """
 : ! Aegis !
-    + Discord: itsfizys
+    + Discord: shinoholic
     + Community: https://discord.gg/aerox (AeroX Development )
     + for any queries reach out Community or DM me.
 """
@@ -114,7 +114,7 @@ class _Logger:
             "",
             dim   ("  ─────────────────────────────────────────────────"),
             f"  {green('●')} {white('Join2Create Bot')} {dim('|')}   {white('discord.gg/aerox')}",
-            f"  {green('●')} {white('Developer')}      {dim('|')}   {white('itsfizys · AeroX Development')}",
+            f"  {green('●')} {white('Developer')}      {dim('|')}   {white('shinoholic · AeroX Development')}",
             dim   ("  ─────────────────────────────────────────────────"),
             "",
         ]

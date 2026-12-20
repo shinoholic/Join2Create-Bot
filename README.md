@@ -2,7 +2,7 @@
 
 A Discord bot built with **discord.py** that lets users create and manage temporary voice channels in their server. All responses use Discord's **Components V2** — no legacy embeds.
 
-**Developer:** itsfizys  
+**Developer:** shinoholic  
 **Support Server:** [AeroX Development](https://discord.gg/aerox)
 
 ---
